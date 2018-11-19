@@ -1,3 +1,23 @@
+# Custom mappings
+
+Use `User FilaViewerInit` autocmd. The autocmd is executed on the fila window.
+
+```vim
+function! s:fila_viewer_init() abort
+  nmap <buffer><nowait> s <Plug>(fila-action-open-select)
+  nmap <buffer><nowait> p <Plug>(fila-action-open-pedit)
+  nmap <buffer><nowait> <C-j> <Plug>(fila-action-mark-toggle)j
+  nmap <buffer><nowait> <C-k> <Plug>(fila-action-mark-toggle)k
+  nmap <buffer><nowait> N  <Plug>(fila-action-new-file)
+  nmap <buffer><nowait> K  <Plug>(fila-action-new-directory)
+  nmap <buffer><nowait> m  <Plug>(fila-action-move)
+  nmap <buffer><nowait> c  <Plug>(fila-action-copy)
+  nmap <buffer><nowait> p  <Plug>(fila-action-paste)
+  nmap <buffer><nowait> d  <Plug>(fila-action-delete)
+endfunction
+autocmd User FilaViewerInit call s:fila_viewer_init()
+```
+
 # Perform `tcd` when `enter` or `leave` only on drawer style
 
 Note that `tcd` perform `lcd` on all windows in the current tabpage.
