@@ -20,6 +20,7 @@ autocmd User FilaViewerInit call s:fila_viewer_init()
 
 # Perform `tcd` when `enter` or `leave` only on drawer style
 
+Use `fila#drawer#is_drawer(win_getid())` to determine if the current window is in a project drawer.
 Note that `tcd` perform `lcd` on all windows in the current tabpage.
 
 ```vim
