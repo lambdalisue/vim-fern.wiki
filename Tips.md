@@ -4,8 +4,8 @@ Use `User FilaViewerInit` autocmd. The autocmd is executed on the fila window.
 
 ```vim
 function! s:fila_viewer_init() abort
-  nmap <buffer><nowait> s <Plug>(fila-action-open-select)
-  nmap <buffer><nowait> p <Plug>(fila-action-open-pedit)
+  nmap <buffer><nowait> s <Plug>(fila-action-edit-select)
+  nmap <buffer><nowait> p <Plug>(fila-action-edit-pedit)
   nmap <buffer><nowait> <C-j> <Plug>(fila-action-mark-toggle)j
   nmap <buffer><nowait> <C-k> <Plug>(fila-action-mark-toggle)k
   nmap <buffer><nowait> N  <Plug>(fila-action-new-file)
