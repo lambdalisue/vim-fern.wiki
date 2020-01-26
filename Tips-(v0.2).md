@@ -39,7 +39,7 @@ augroup END
 
 Use `s:init_fern()` above like:
 
-```
+```vim
 function! s:init_fern() abort
   " Define NERDTree like mappings
   nmap <buffer> o <Plug>(fern-action-open:edit)
