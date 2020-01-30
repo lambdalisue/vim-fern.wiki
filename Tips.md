@@ -70,6 +70,24 @@ https://github.com/preservim/nerdtree/blob/master/doc/NERDTree.txt#L247-L293
 
 Note that some features are missing.
 
+## Perform `expand or collapse directory`
+
+Use `fern#smart#leaf` like below:
+
+```vim
+function! s:init_fern() abort
+  nmap <buffer><expr>
+      \ <Plug>(fern-my-expand-or-collapse)
+      \ fern#smart#leaf(
+      \   "\<Plug>(fern-action-collapse)",
+      \   "\<Plug>(fern-action-expand)",
+      \   "\<Plug>(fern-action-collapse)",
+      \ )
+
+  nmap <buffer><nowait> l <Plug>(fern-my-expand-or-collapse)
+endfunction
+```
+
 ## Perform `enter` in explorer style but `expand` in drawer style
 
 Use `fern#smart#drawer` like below:
