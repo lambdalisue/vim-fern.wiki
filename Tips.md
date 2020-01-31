@@ -140,7 +140,7 @@ endfunction
 
 ## Enter a project root via `^`
 
-```
+```vim
 function! s:fern_init() abort
   " Find and enter project root
   nmap <buffer><expr><silent>
