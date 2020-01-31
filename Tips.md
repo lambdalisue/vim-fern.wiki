@@ -162,3 +162,19 @@ function! s:map_enter_project_root(helper) abort
   execute printf('Fern %s', fnameescape(path))
 endfunction
 ```
+
+## Open [bookmark:///](https://github.com/lambdalisue/fern-bookmark.vim) and return via `<C-^>`
+
+```vim
+function! s:fern_init() abort
+  " Open bookmark:///
+  nmap <buffer><expr><silent>
+        \ <C-^>
+        \ fern#smart#scheme(
+        \   ":\<C-u>Fern bookmark:///\<CR>",
+        \   {
+        \     'bookmark': "\<C-^>",
+        \   },
+        \ )
+endfunction
+```
