@@ -137,3 +137,28 @@ function! s:init_fern() abort
   nmap <buffer><nowait> <C-h> <Plug>(fern-my-leave)
 endfunction
 ```
+
+## Enter a project root via `^`
+
+```
+function! s:fern_init() abort
+  " Find and enter project root
+  nmap <buffer><expr><silent>
+        \ ^
+        \ fern#smart#scheme(
+        \   "^",
+        \   {
+        \     'file': ":\<C-u>call fern#helper#call(funcref('\<SID>map_enter_project_root'))\<CR>",
+        \   }
+        \ )
+endfunction
+
+
+function! s:map_enter_project_root(helper) abort
+  " NOTE: require 'file' scheme
+  let root = a:helper.get_root_node()
+  let path = root._path
+  let path = finddir('.git/..', path . ';')
+  execute printf('Fern %s', fnameescape(path))
+endfunction
+```
