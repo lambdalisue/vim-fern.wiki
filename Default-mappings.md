@@ -1,4 +1,6 @@
-### Mappings
+**Hit `?` on a fern window to see actual mappings.**
+
+### Mappings (Scheme-less)
 
 The following mappings/actions are available among any fern buffer
 
@@ -44,7 +46,7 @@ The following mappings/actions are available among any fern buffer
 
 [t9md/vim-choosewin]: https://github.com/t9md/vim-choosewin
 
-And the following mappings/actions are available in builtin `file` scheme
+### Mapping (file)
 
 | Mapping | Action            | Description                                                                                                       |
 | ------- | ----------------- | ----------------------------------------------------------------------------------------------------------------- |
