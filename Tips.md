@@ -143,12 +143,15 @@ endfunction
 ```vim
 function! s:fern_init() abort
   " Find and enter project root
+  nnoremap <buffer><silent>
+        \ <Plug>(fern-my-enter-project-root)
+        \ :<C-u>call fern#helper#call(funcref('<SID>map_enter_project_root'))<CR>
   nmap <buffer><expr><silent>
         \ ^
         \ fern#smart#scheme(
         \   "^",
         \   {
-        \     'file': ":\<C-u>call fern#helper#call(funcref('\<SID>map_enter_project_root'))\<CR>",
+        \     'file': "\<Plug>(fern-my-enter-project-root)",
         \   }
         \ )
 endfunction
@@ -168,10 +171,13 @@ endfunction
 ```vim
 function! s:fern_init() abort
   " Open bookmark:///
+  nnoremap <buffer><silent>
+        \ <Plug>(fern-my-enter-bookmark)
+        \ :<C-u>Fern bookmark:///<CR>
   nmap <buffer><expr><silent>
         \ <C-^>
         \ fern#smart#scheme(
-        \   ":\<C-u>Fern bookmark:///\<CR>",
+        \   "\<Plug>(fern-my-enter-bookmark)",
         \   {
         \     'bookmark': "\<C-^>",
         \   },
