@@ -10,10 +10,10 @@ Plug 'lambdalisue/fern.vim'
 call dein#add('lambdalisue/fern.vim')
 ```
 
-## With [minipac](https://github.com/k-takata/minpac)
+## With [minpac](https://github.com/k-takata/minpac)
 
 ```vim
-call minipac#add('lambdalisue/fern.vim')
+call minpac#add('lambdalisue/fern.vim')
 ```
 
 ## Additional requirements
