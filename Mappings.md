@@ -1,14 +1,20 @@
 **Hit `?` on a fern window to see actual mappings.**
 
+## Core
+
+The following mappings/actions are core feature so cannot be disabled by `g:fern#disable_default_mappings`
+
+| Mapping | Action | Description |
+| ------------------- | ---------------------- | ------------------------------------------------------------------------------------- |
+| `a`                 | `choice`                       | Open a prompt to input an action name to perform                                      |
+| `.`                 | `repeat`                       | Repeat previous action invoked from a prompt                                          |
+| `?`                 | `help`                 | Output mappings/actions to a pseudo buffer as help                                    |
 ## Scheme less
 
 The following mappings/actions are available among any fern buffer
 
 | Mapping             | Action                 | Description                                                                           |
 | ------------------- | ---------------------- | ------------------------------------------------------------------------------------- |
-| `a`                 |                        | Open a prompt to input an action name to perform                                      |
-| `.`                 |                        | Repeat previous action invoked from a prompt                                          |
-| `?`                 | `help`                 | Output mappings/actions to a pseudo buffer as help                                    |
 | `<C-c>`             | `cancel`               | Cancel any operation under processing                                                 |
 | `<C-l>`             | `redraw`               | Redraw content of the buffer                                                          |
 |                     | `debug`                | Show a debug information of a node under the cursor                                    |
