@@ -200,8 +200,7 @@ augroup my-fern-hijack
 augroup END
 
 function! s:hijack_directory() abort
-  let path = expand('%')
-  if !isdirectory(path)
+  if !isdirectory(expand('%'))
     return
   endif
   Fern %
