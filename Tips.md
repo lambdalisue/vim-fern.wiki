@@ -140,6 +140,8 @@ endfunction
 
 ## Enter a project root via `^`
 
+See https://github.com/lambdalisue/fern-mapping-project-top 
+
 ```vim
 function! s:fern_init() abort
   " Find and enter project root
