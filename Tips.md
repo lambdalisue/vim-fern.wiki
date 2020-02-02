@@ -196,7 +196,7 @@ let g:loaded_netrwFileHandlers = 1
 
 augroup my-fern-hijack
   autocmd!
-  autocmd BufEnter * nested call s:hijack_directory()
+  autocmd BufEnter * ++nested call s:hijack_directory()
 augroup END
 
 function! s:hijack_directory() abort
