@@ -204,6 +204,6 @@ function! s:hijack_directory() abort
   if !isdirectory(path)
     return
   endif
-  execute 'Fern %'
+  Fern %
 endfunction
 ```
