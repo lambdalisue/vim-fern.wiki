@@ -208,3 +208,11 @@ function! s:hijack_directory() abort
   Fern %
 endfunction
 ```
+
+## Stay after open
+
+Use `<C-w><C-p>` like
+
+```
+nmap <buffer> <Plug>(my-fern-open-and-stay) <Plug>(fern-action-open)<C-w><C-p>
+```
