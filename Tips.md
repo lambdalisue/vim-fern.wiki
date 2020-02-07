@@ -205,6 +205,7 @@ function! s:hijack_directory() abort
   if !isdirectory(expand('%'))
     return
   endif
+  bwipeout %
   Fern %
 endfunction
 ```
