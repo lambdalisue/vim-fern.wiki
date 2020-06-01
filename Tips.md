@@ -214,13 +214,13 @@ endfunction
 
 Use `<C-w><C-p>` like
 
-```
+```vim
 nmap <buffer> <Plug>(my-fern-open-and-stay) <Plug>(fern-action-open)<C-w><C-p>
 ```
 
 ## Start fern.vim on Vim startup with a particular directory
 
-```
+```vim
 augroup my-fern-startup
   autocmd! *
   autocmd VimEnter * ++nested Fern ~/
