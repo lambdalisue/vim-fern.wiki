@@ -217,3 +217,12 @@ Use `<C-w><C-p>` like
 ```
 nmap <buffer> <Plug>(my-fern-open-and-stay) <Plug>(fern-action-open)<C-w><C-p>
 ```
+
+## Start fern.vim on Vim startup with a particular directory
+
+```
+augroup my-fern-startup
+  autocmd! *
+  autocmd VimEnter * ++nested Fern ~/
+augroup END
+```
