@@ -12,7 +12,7 @@ function! s:smart_path() abort
     return fnamemodify('.', ':p')
   endif
   return fnamemodify(expand('%'), ':p:h')
-endfunctio
+endfunction
 ```
 
 ## How to customize fern buffer
