@@ -202,11 +202,12 @@ augroup my-fern-hijack
 augroup END
 
 function! s:hijack_directory() abort
-  if !isdirectory(expand('%'))
+  let path = expand('%:p')
+  if !isdirectory(path)
     return
   endif
   bwipeout %
-  Fern %
+  execute printf('Fern %s', fnameescape(path))
 endfunction
 ```
 
