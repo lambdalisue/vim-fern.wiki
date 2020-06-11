@@ -113,7 +113,7 @@ endfunction
 
 ## Perform `tcd` when `enter/leave` only in drawer style
 
-**DOES NOT WORKING FOR NOW**
+**DOES NOT WORK FOR NOW**
 
 Use `fern#smart#drawer` like below:
 
