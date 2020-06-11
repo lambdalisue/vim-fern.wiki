@@ -113,6 +113,8 @@ endfunction
 
 ## Perform `tcd` when `enter/leave` only in drawer style
 
+**DOES NOT WORKING FOR NOW**
+
 Use `fern#smart#drawer` like below:
 
 ```vim
