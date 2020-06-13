@@ -221,6 +221,16 @@ Use `<C-w><C-p>` like
 nmap <buffer> <Plug>(my-fern-open-and-stay) <Plug>(fern-action-open)<C-w><C-p>
 ```
 
+## Close fern after open
+
+Use `:FernDo` to execute `close` command after open
+
+```vim
+nmap <buffer><silent> <Plug>(fern-my-open-and-close)
+      \ <Plug>(fern-action-open)
+      \ :<C-u>FernDo close -drawer -stay<CR>
+```
+
 ## Start fern.vim on Vim startup with a particular directory
 
 ```vim
