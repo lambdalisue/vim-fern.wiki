@@ -115,7 +115,7 @@ endfunction
 
 Use `<Plug>(fern-wait)` to wait `enter` or `leave` action like:
 
-```
+```vim
 nmap <buffer> <Plug>(fern-my-enter-and-tcd)
       \ <Plug>(fern-action-enter)
       \ <Plug>(fern-wait)
