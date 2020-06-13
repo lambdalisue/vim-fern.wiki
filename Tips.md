@@ -111,33 +111,20 @@ function! s:init_fern() abort
 endfunction
 ```
 
-## Perform `tcd` when `enter/leave` only in drawer style
+## Perform `tcd` on the root node after `enter` or `leave` action
 
-**DOES NOT WORK FOR NOW**
+Use `<Plug>(fern-wait)` to wait `enter` or `leave` action like:
 
-Use `fern#smart#drawer` like below:
+```
+nmap <buffer> <Plug>(fern-my-enter-and-tcd)
+      \ <Plug>(fern-action-enter)
+      \ <Plug>(fern-wait)
+      \ <Plug>(fern-action-tcd:root)
 
-```vim
-function! s:init_fern() abort
-  nmap <buffer><expr>
-        \ <Plug>(fern-my-open-or-enter)
-        \ fern#smart#drawer(
-        \   "\<Plug>(fern-open-or-enter)\<Plug>(fern-action-tcd)",
-        \   "\<Plug>(fern-open-or-enter)",
-        \ )
-
-  nmap <buffer><expr>
-        \ <Plug>(fern-my-leave)
-        \ fern#smart#drawer(
-        \   "\<Plug>(fern-action-leave)\<Plug>(fern-action-tcd)",
-        \   "\<Plug>(fern-action-leave)",
-        \ )
-
-  nmap <buffer><nowait> <Return> <Plug>(fern-my-open-or-enter)
-  nmap <buffer><nowait> <Backspace> <Plug>(fern-my-leave)
-  nmap <buffer><nowait> <C-m> <Plug>(fern-my-open-or-enter)
-  nmap <buffer><nowait> <C-h> <Plug>(fern-my-leave)
-endfunction
+nmap <buffer> <Plug>(fern-my-leave-and-tcd)
+      \ <Plug>(fern-action-leave)
+      \ <Plug>(fern-wait)
+      \ <Plug>(fern-action-tcd:root)
 ```
 
 ## Enter a project root via `^`
