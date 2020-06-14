@@ -1,9 +1,9 @@
-## How to map a commnad to open a buffer parent directory or current working directory when the buffer is not a file
+## How to map a command to open a buffer parent directory or current working directory when the buffer is not a file
 
 Use `<C-r>=...<CR>` to specify a special function like below:
 
 ```vim
-nnoremap <sielnt> <Leader>ee :<C-u>Fern <C-r>=<SID>smart_path()<CR><CR>
+nnoremap <silent> <Leader>ee :<C-u>Fern <C-r>=<SID>smart_path()<CR><CR>
 
 " Return a parent directory of the current buffer when the buffer is a file.
 " Otherwise it returns a current working directory.
