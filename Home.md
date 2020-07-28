@@ -33,6 +33,8 @@ Feel free to use this page to advertise your fern.vim plugins 👍
 
 - https://github.com/lambdalisue/fern-bookmark.vim
   - Add `bookmark` scheme to manage local file/directory bookmarks
+- https://github.com/lambdalisue/fern-renderer-nerdfont.vim
+  - Use [lambdalisue/nerdfont.vim](https://github.com/lambdalisue/nerdfont.vim) to render nodes nicely
 - https://github.com/lambdalisue/fern-renderer-devicons.vim
   - Use [ryanosis/vim-devicons](https://github.com/ryanoasis/vim-devicons) to render nodes nicely
 - https://github.com/lambdalisue/fern-comparator-lexical.vim
