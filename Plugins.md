@@ -1,4 +1,4 @@
-**Feel free to use this page for advertising your fern.vim plugins 👍 **
+Feel free to use this page for advertising your fern.vim plugins 👍
 
 # Scheme plugins
 
