@@ -8,4 +8,4 @@
 - [The musings of bluz71 - Vim Plugins I Like](https://bluz71.github.io/2017/05/21/vim-plugins-i-like.html#fernvim)
 
 ### Magazine
-- [Software Design 2020/08 (Japanese)](https://gihyo.jp/magazine/SD/archive/2020/202008)
+- [Software Design 2020年8月号 (Japanese)](https://gihyo.jp/magazine/SD/archive/2020/202008)
