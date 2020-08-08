@@ -3,6 +3,7 @@
 ### Reddit
 - [https://github.com/lambdalisue/fern.vim](https://www.reddit.com/r/vimplugins/comments/euplzc/httpsgithubcomlambdalisuefernvim/)
 - [fern.vim - a modern asynchronous file manager for Vim](https://www.reddit.com/r/vim/comments/i1p3s9/fernvim_a_modern_asynchronous_file_manager_for_vim/)
+- [fern.vim - a modern asynchronous file manager for Neovim (and Vim)](https://www.reddit.com/r/neovim/comments/i1p4p1/fernvim_a_modern_asynchronous_file_manager_for/)
 
 ### Blog
 - [The musings of bluz71 - Vim Plugins I Like](https://bluz71.github.io/2017/05/21/vim-plugins-i-like.html#fernvim)
