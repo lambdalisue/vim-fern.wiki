@@ -7,6 +7,7 @@
 
 ### Blog
 - [The musings of bluz71 - Vim Plugins I Like](https://bluz71.github.io/2017/05/21/vim-plugins-i-like.html#fernvim)
+- [fern.vimでファイルビューワーつけてvimをしたい (Japanese)](https://hiroyukim.hatenablog.com/entry/2020/01/28/150352)
 
 ### Magazine
 - [Software Design 2020年8月号 (Japanese)](https://gihyo.jp/magazine/SD/archive/2020/202008)
