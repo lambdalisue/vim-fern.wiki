@@ -10,17 +10,31 @@ Add `bookmark` scheme to manage local file/directory bookmarks
 
 vim-iced debugging plugin powered by fern.vim
 
+# Badge plugin
+
+### [fern-git-status.vim](https://github.com/lambdalisue/fern-git-status.vim)
+
+Show the git status of each node as node badge.
+
+![](https://user-images.githubusercontent.com/546312/89777703-2483cd80-db47-11ea-84dc-7690d2996d89.png)
+
 # Renderer plugins
 
 ### [fern-renderer-nerdfont.vim](https://github.com/lambdalisue/fern-renderer-nerdfont.vim)
 
 Use [lambdalisue/nerdfont.vim](https://github.com/lambdalisue/nerdfont.vim) to render nodes nicely.
 
+![](https://user-images.githubusercontent.com/546312/88701008-6c1c5980-d144-11ea-8d6b-d4f4290274a6.png)
+
 ### [fern-renderer-devicons.vim](https://github.com/lambdalisue/fern-renderer-devicons.vim)
 
 Use [ryanosis/vim-devicons](https://github.com/ryanoasis/vim-devicons) to render nodes nicely
 
 # Mapping plugins
+
+### [fern-mapping-git.vim](https://github.com/lambdalisue/fern-mapping-git.vim)
+
+Add git related mappings
 
 ### [fern-mapping-project-top.vim](https://github.com/lambdalisue/fern-mapping-project-top.vim)
 
