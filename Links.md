@@ -11,3 +11,6 @@
 
 ### Magazine
 - [Software Design 2020年8月号 (Japanese)](https://gihyo.jp/magazine/SD/archive/2020/202008)
+
+### Integration
+- [vim-airline](https://github.com/vim-airline/vim-airline/pull/2176)
