@@ -56,6 +56,10 @@ The fern plugin for mapping to collapse or leave.
 
 The fern plugin to call your custom function.
 
+### [fern-mapping-quickfix.vim](https://github.com/lambdalisue/fern-mapping-quickfix.vim)
+
+Send selected nodes to quickfix/location list.
+
 # Comparator plugins
 
 ### [fern-comparator-lexical.vim](https://github.com/lambdalisue/fern-comparator-lexical.vim)
