@@ -1,6 +1,6 @@
 ### How to display dot (.) files
 
-Execute `hidden:set` adtion or hit `!` to toggle.
+Execute `hidden:set` action or hit `!` to toggle.
 
 
 ### How to filter nodes
