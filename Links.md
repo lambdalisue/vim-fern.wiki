@@ -1,5 +1,8 @@
 ## Please share links related to fern.vim
 
+### YouTube
+- [https://youtu.be/oFc2kr734rs](Switching from NERDTree to Fern for a Vim Tree View Plugin)
+
 ### Reddit
 - [https://github.com/lambdalisue/fern.vim](https://www.reddit.com/r/vimplugins/comments/euplzc/httpsgithubcomlambdalisuefernvim/)
 - [fern.vim - a modern asynchronous file manager for Vim](https://www.reddit.com/r/vim/comments/i1p3s9/fernvim_a_modern_asynchronous_file_manager_for_vim/)
