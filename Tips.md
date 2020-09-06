@@ -260,3 +260,5 @@ augroup END
 " You need this otherwise you cannot switch modified buffer
 set hidden
 ```
+
+See https://github.com/lambdalisue/fern.vim/issues/193 for more detail
