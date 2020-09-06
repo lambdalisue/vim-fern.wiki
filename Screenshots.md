@@ -21,5 +21,15 @@ let g:fern#renderer#default#expanded_symbol = "├┬ "
 
 #### fern.vim with user customization to make it look like a vimfiler by @bluz71
 https://github.com/lambdalisue/fern.vim/issues/127#issuecomment-667813042
+https://bluz71.github.io/2017/05/21/vim-plugins-i-like.html#fernvim
+
 ![](https://user-images.githubusercontent.com/11382509/89149076-e57dd700-d59e-11ea-9895-999900c1ce9a.png)
 
+```vim
+let g:fern#mark_symbol                       = '●'
+let g:fern#renderer#default#collapsed_symbol = '▷ '
+let g:fern#renderer#default#expanded_symbol  = '▼ '
+let g:fern#renderer#default#leading          = ' '
+let g:fern#renderer#default#leaf_symbol      = ' '
+let g:fern#renderer#default#root_symbol      = '~ '
+```
