@@ -32,6 +32,10 @@ Use [ryanosis/vim-devicons](https://github.com/ryanoasis/vim-devicons) to render
 
 # Mapping plugins
 
+### [fern-mapping-mark-children.vim](https://github.com/lambdalisue/fern-mapping-mark-children.vim)
+
+Add mappings to mark child nodes of the cursor node.
+
 ### [fern-mapping-git.vim](https://github.com/lambdalisue/fern-mapping-git.vim)
 
 Add git related mappings
