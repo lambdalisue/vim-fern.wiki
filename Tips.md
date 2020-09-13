@@ -211,6 +211,8 @@ nmap <buffer> <Plug>(my-fern-open-and-stay) <Plug>(fern-action-open)<C-w><C-p>
 
 ## Close fern after open
 
+**DOES NOT WORK**
+
 Use `:FernDo` to execute `close` command after open
 
 ```vim
