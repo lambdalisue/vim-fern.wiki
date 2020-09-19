@@ -2,6 +2,7 @@
 
 ### YouTube
 - [Switching from NERDTree to Fern for a Vim Tree View Plugin](https://youtu.be/oFc2kr734rs)
+- [Fern Vim: It's Been Fun Netrw, But I Have A Better File Tree](https://youtu.be/YpzIhRoZ-tk)
 
 ### Reddit
 - [https://github.com/lambdalisue/fern.vim](https://www.reddit.com/r/vimplugins/comments/euplzc/httpsgithubcomlambdalisuefernvim/)
