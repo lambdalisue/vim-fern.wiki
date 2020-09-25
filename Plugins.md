@@ -69,3 +69,9 @@ Send selected nodes to quickfix/location list.
 ### [fern-comparator-lexical.vim](https://github.com/lambdalisue/fern-comparator-lexical.vim)
 
 Add `"lexical"` comparator to sort nodes in lexical order
+
+# Other plugins
+
+### [fern-hijack.vim](https://github.com/lambdalisue/fern-hijack.vim)
+
+Make the fern.vim as a default file explorer instead of Netrw
