@@ -177,29 +177,7 @@ endfunction
 ```
 
 ## Use fern as a default directory browser (hijack netrw)
-https://github.com/lambdalisue/fern.vim/issues/193
-
-```vim
-" Disable netrw
-let g:loaded_netrw             = 1
-let g:loaded_netrwPlugin       = 1
-let g:loaded_netrwSettings     = 1
-let g:loaded_netrwFileHandlers = 1
-
-augroup my-fern-hijack
-  autocmd!
-  autocmd BufEnter * ++nested call s:hijack_directory()
-augroup END
-
-function! s:hijack_directory() abort
-  let path = expand('%:p')
-  if !isdirectory(path)
-    return
-  endif
-  bwipeout %
-  execute printf('Fern %s', fnameescape(path))
-endfunction
-```
+Use https://github.com/lambdalisue/fern-hijack.vim
 
 ## Stay after open
 
