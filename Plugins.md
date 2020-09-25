@@ -1,5 +1,7 @@
 Feel free to use this page for advertising your fern.vim plugins 👍
 
+https://github.com/topics/fern-vim-plugin
+
 # Scheme plugins
 
 ### [fern-bookmark.vim](https://github.com/lambdalisue/fern-bookmark.vim)
