@@ -1,6 +1,8 @@
 # Windows
 
-Supported
+Supported but
+
+- UNC path is not supported
 
 # macOS
 
