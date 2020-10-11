@@ -127,6 +127,17 @@ nmap <buffer> <Plug>(fern-my-leave-and-tcd)
       \ <Plug>(fern-action-tcd:root)
 ```
 
+## Perform `tcd` on the root node on BufEnter autocmd
+
+Use `feedkeys()` to execute the `<Plug>(fern-action-tcd:root)` like:
+
+```vim
+  augroup my_fern_tcd
+    autocmd! * <buffer>
+    autocmd BufEnter <buffer> call feedkeys("\<Plug>(fern-action-tcd:root)")
+  augroup END
+```
+
 ## Enter a project root via `^`
 
 See https://github.com/lambdalisue/fern-mapping-project-top.vim
