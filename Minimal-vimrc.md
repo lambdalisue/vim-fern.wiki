@@ -40,7 +40,7 @@ Then add extra settings to reproduce the issue.
 
 Create `vimrc` file like
 
-```vimrc
+```vim
 if exists('+compatible') && &compatible
   set nocompatible
 endif
