@@ -1,4 +1,4 @@
-# Native
+# With Native Vim/Neovim
 
 First, create `~/vimrc.min` with the following content
 
