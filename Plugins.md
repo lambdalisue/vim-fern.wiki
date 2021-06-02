@@ -31,3 +31,7 @@ The fern plugin for mapping to collapse or leave.
 ### [fern-mapping-call-function.vim](https://github.com/hrsh7th/fern-mapping-call-function.vim)
 
 The fern plugin to call your custom function.
+
+### [fern-preview.vim](https://github.com/yuki-yano/fern-preview.vim)
+
+The fern plugin to open file preview windows in popup window or floating window.
