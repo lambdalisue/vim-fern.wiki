@@ -60,7 +60,7 @@ function! s:init_fern() abort
   nmap <buffer> cd <Plug>(fern-action-cd)
   nmap <buffer> CD gg<Plug>(fern-action-cd)<C-o>
 
-  nmap <buffer> I <Plug>(fern-action-hide-toggle)
+  nmap <buffer> I <Plug>(fern-action-hidden-toggle)
 
   nmap <buffer> q :<C-u>quit<CR>
 endfunction
