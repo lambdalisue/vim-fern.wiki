@@ -57,9 +57,9 @@ The following mappings/actions are available among any fern buffer
 
 | Mapping | Action            | Description                                                                                                       |
 | ------- | ----------------- | ----------------------------------------------------------------------------------------------------------------- |
-|         | `cd`              | Chnage directory to the root node of the tree with `cd` command                                                   |
-|         | `lcd`             | Chnage directory to the root node of the tree with `lcd` command                                                  |
-|         | `tcd`             | Chnage directory to the root node of the tree with `tcd` command                                                  |
+|         | `cd`              | Change directory to the root node of the tree with `cd` command                                                   |
+|         | `lcd`             | Change directory to the root node of the tree with `lcd` command                                                  |
+|         | `tcd`             | Change directory to the root node of the tree with `tcd` command                                                  |
 | `x`     | `open:system`     | Open a node under the cursor with a system program                                                                |
 | `N`     | `new-file`        | Create a new file under a node under the cursor                                                                   |
 | `K`     | `new-dir`         | Create a new directory under a node under the cursor                                                              |
@@ -69,8 +69,8 @@ The following mappings/actions are available among any fern buffer
 | `M`     | `clipboard-move`  | Save files/directories of selected nodes to the internal clipboard to move                                        |
 | `P`     | `clipboard-pate`  | Paste files/directories to a node under the cursor from the internal clipboard                                    |
 |         | `clipboard-clear` | Clear the internal clipboard                                                                                      |
-| `D`     | `trash`           | Move files/directries of selected nodes to the system trash-bin                                                   |
-|         | `remove`          | Remove files/directries of selected nodes                                                                         |
+| `D`     | `trash`           | Move files/directories of selected nodes to the system trash-bin                                                   |
+|         | `remove`          | Remove files/directories of selected nodes                                                                         |
 | `R`     | `rename`          | Start renamer to rename multiple files/directories by using Vim buffer (like exrename in [Shougo/vimfiler.vim][]) |
 |         | `terminal`        | Start `:term` on the parent path of the cursor node                                                               |
 
