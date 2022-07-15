@@ -1,3 +1,8 @@
+### `^_` shows up at the end of files
+
+Make sure that `conceal` feature of Vim is enabled. macOS built-in Vim doesn't so you need to install vim with homebrew or so on.
+https://github.com/lambdalisue/fern.vim/issues/396#issuecomment-1073507080
+
 ### How to display dot (.) files
 
 Execute `hidden:set` action or hit `!` to toggle.
