@@ -37,10 +37,6 @@ Then add extra settings to reproduce the issue.
 Create `vimrc` file like
 
 ```vim
-if exists('+compatible') && &compatible
-  set nocompatible
-endif
-
 if has('nvim')
   set runtimepath^=~/.vim
   set runtimepath+=~/.vim/after
