@@ -3,10 +3,6 @@
 First, create `~/vimrc.min` with the following content
 
 ```vim
-if exists('+compatible') && &compatible
-  set nocompatible
-endif
-
 " Disable Vim's native pack feature
 set packpath=
 
