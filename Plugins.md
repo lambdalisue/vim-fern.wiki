@@ -35,3 +35,9 @@ The fern plugin to call your custom function.
 ### [fern-preview.vim](https://github.com/yuki-yano/fern-preview.vim)
 
 The fern plugin to open file preview windows in popup window or floating window.
+
+# Render Plugin
+
+### [fern-renderer-web-devicons.nvim](https://github.com/TheLeoP/fern-renderer-web-devicons.nvim)
+
+The fern plugin to add file type icons through [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons).
