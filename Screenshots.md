@@ -34,8 +34,8 @@ let g:fern#renderer#default#leaf_symbol      = ' '
 let g:fern#renderer#default#root_symbol      = '~ '
 ```
 
-#### fern.vim with a [custom nerdfont renderer](https://github.com/brandon1024/fern-renderer-nf.vim) by @brandon1024
+#### vim-fern with a [custom nerdfont renderer](https://github.com/brandon1024/fern-renderer-nf.vim) by @brandon1024
 
-![screenshot](https://github.com/lambdalisue/fern.vim/assets/22732449/48cf75bc-3896-46dd-9270-2985d08f9cba)
+![image](https://github.com/user-attachments/assets/41d73526-9d67-4909-96c3-62335ce0d2f7)
 
-- [brandon1024/.dotfiles](https://github.com/brandon1024/.dotfiles/blob/master/.vim/pack/config/opt/plugins/plugin/fern.vim)
+- [brandon1024/.dotfiles](https://github.com/brandon1024/.dotfiles/blob/master/.vim/pack/config/opt/plugins/plugin/vim-fern.vim)
