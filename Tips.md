@@ -201,7 +201,7 @@ nmap <buffer> <Plug>(my-fern-open-and-stay) <Plug>(fern-action-open)<C-w><C-p>
 ## Close fern after open
 
 Use `:FernDo` to execute `close` command after open.
-Note that `<Plug>(fer-close-drawer)` is a **global** mapping.
+Note that `<Plug>(fern-close-drawer)` is a **global** mapping.
 
 ```vim
   nnoremap <Plug>(fern-close-drawer) :<C-u>FernDo close -drawer -stay<CR>
