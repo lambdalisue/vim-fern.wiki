@@ -1,23 +1,23 @@
-Welcome to the fern.vim wiki!
+Welcome to the vim-fern wiki!
 
 # How to install
 
 ## With [vim-plug](https://github.com/junegunn/vim-plug)
 
 ```vim
-Plug 'lambdalisue/fern.vim'
+Plug 'lambdalisue/vim-fern'
 ```
 
 ## With [dein.vim](https://github.com/Shougo/dein.vim)
 
 ```vim
-call dein#add('lambdalisue/fern.vim')
+call dein#add('lambdalisue/vim-fern')
 ```
 
 ## With [minpac](https://github.com/k-takata/minpac)
 
 ```vim
-call minpac#add('lambdalisue/fern.vim')
+call minpac#add('lambdalisue/vim-fern')
 ```
 
 ## Additional requirements
