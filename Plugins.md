@@ -36,6 +36,12 @@ The fern plugin to call your custom function.
 
 The fern plugin to open file preview windows in popup window or floating window.
 
+### [git2.nvim](https://github.com/Freed-Wu/git2.nvim)
+
+The [fern plugin](https://github.com/Freed-Wu/git2.nvim#fernvim) can replace [fern-mapping-git.vim](https://github.com/lambdalisue/fern-mapping-git.vim)
+and [fern-git-status.vim](https://github.com/lambdalisue/fern-git-status.vim)
+for neovim.
+
 # Render Plugin
 
 ### [fern-renderer-web-devicons.nvim](https://github.com/TheLeoP/fern-renderer-web-devicons.nvim)
